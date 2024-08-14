@@ -1,1 +1,1 @@
-Welcome to the EML-Lib-v2 wiki!
+Welcome to the EML Lib wiki!
