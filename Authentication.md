@@ -1,6 +1,6 @@
 Mojang accounts are no longer supported by Minecraft. You must now use a Microsoft account.
 
-# Microsoft authentication
+## Microsoft authentication
 
 > [!WARNING]
 > Microsoft authentication **requires** Electron! Please install Electron with `npm i electron`.
@@ -9,7 +9,7 @@ Mojang accounts are no longer supported by Minecraft. You must now use a Microso
 const { MicrosoftAuth } = require('eml-lib')
 ```
 
-# Azuriom Authentication
+## Azuriom Authentication
 
 If you have a website running [Azuriom](https://azuriom.com/), you can authenticate players with their account on your website, using AzAuth.
 
@@ -17,7 +17,7 @@ If you have a website running [Azuriom](https://azuriom.com/), you can authentic
 const { AzAuth } = require('eml-lib')
 ```
 
-# Crack authentication
+## Crack authentication
 
 > [!CAUTION]
 > This authentication method is **not secure** and **not legal**. Please use crack authentication for tests and development purpose only.
