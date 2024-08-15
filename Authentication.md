@@ -9,7 +9,7 @@ Mojang accounts are no longer supported by Minecraft. You must now use a Microso
 const { MicrosoftAuth } = require('eml-lib')
 ```
 
-# Azuriom Authentication
+# Azuriom authentication
 
 If you have a website running [Azuriom](https://azuriom.com/), you can authenticate players with their account on your website, using AzAuth.
 
