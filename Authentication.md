@@ -7,6 +7,22 @@ Mojang accounts are no longer supported by Minecraft. You must now use a Microso
 
 ```js
 const { MicrosoftAuth } = require('eml-lib')
+
+app.whenReady().then(auth)
+
+async function auth() {
+  const mainWindow = new BrowserWindow()
+
+  const auth = new MicrosoftAuth(mainWindow)
+
+  let account
+
+  try {
+    account = await auth.auth()
+  } catch (error) {
+    console.error(error)
+  }
+}
 ```
 
 # Azuriom authentication
