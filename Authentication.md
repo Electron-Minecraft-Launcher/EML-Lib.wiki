@@ -7,6 +7,7 @@ Mojang accounts are no longer supported by Minecraft. You must now use a Microso
 
 ```js
 const { MicrosoftAuth } = require('eml-lib')
+const { app, BrowserWindow } = require('electron')
 
 app.whenReady().then(auth)
 
@@ -32,6 +33,27 @@ If you have a website running [Azuriom](https://azuriom.com/), you can authentic
 
 ```js
 const { AzAuth } = require('eml-lib')
+
+auth()
+
+async function auth() {
+  const auth = new EMLLib.AzAuth('https://my-azuriom-website.com')
+
+  let account
+
+  try {
+    account = await auth.auth('GoldFrite', 'MyPassword123')
+  } catch (error) {
+    if (error.code === 'TWOFA_CODE_REQUIRED') {
+      try {
+        account = await auth.auth('GoldFrite', 'MyPassword', '123456')
+      } catch (error) {
+        console.error(error)
+      }
+    }
+    console.error(error)
+  }
+}
 ```
 
 # Crack authentication
@@ -41,4 +63,6 @@ const { AzAuth } = require('eml-lib')
 
 ```js
 const { CrackAuth } = require('eml-lib')
+
+let account = new CrackAuth().auth('GoldFrite')
 ```
