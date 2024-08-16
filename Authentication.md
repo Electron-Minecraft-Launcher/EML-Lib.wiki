@@ -11,6 +11,7 @@ const { MicrosoftAuth } = require('eml-lib')
 app.whenReady().then(auth)
 
 async function auth() {
+  // Create a simple window for demo.
   const mainWindow = new BrowserWindow()
 
   const auth = new MicrosoftAuth(mainWindow)
