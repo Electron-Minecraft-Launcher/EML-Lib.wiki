@@ -45,7 +45,7 @@ Check for updates of your Launcher. This method will return the version of the l
 | ---------------- | -------- | ------------------------------------- | --------- |
 | `currentVersion` | `string` | The current version of your Launcher. | Yes       |
 
-**Returns:** `Promise<false | Bootstraps>` - `false` if no update is available, or the [bootstraps](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/bootstraps.d.ts) links and version if an update is available.
+**Returns:** `Promise<false>` - No update is available • `Promise<Bootstraps>` The [bootstraps](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/bootstraps.d.ts) files information and version if an update is available.
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.
 
