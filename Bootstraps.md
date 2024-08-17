@@ -1,6 +1,4 @@
-You can use Bootstraps to update users' Launchers.
-
-You can use the `Bootstraps` class to update users' Launchers. It is recommended to use this class to check for updates and update the Launcher at the start of the application.
+You can use Bootstraps to update users' Launchers. It is recommended to use this class to check for updates and update the Launcher at the start of the application.
 
 > [!WARNING]
 > Bootstraps requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
@@ -45,7 +43,7 @@ Check for updates of your Launcher. This method will return the version of the l
 | ---------------- | -------- | ------------------------------------- | --------- |
 | `currentVersion` | `string` | The current version of your Launcher. | Yes       |
 
-**Returns:** `Promise<false>` - No update is available • `Promise<Bootstraps>` The [bootstraps](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/bootstraps.d.ts) files information and version if an update is available.
+**Returns:** `Promise<null>` - No update is available • `Promise<Bootstraps>` - The [bootstraps](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/bootstraps.d.ts) files information and version if an update is available.
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.
 

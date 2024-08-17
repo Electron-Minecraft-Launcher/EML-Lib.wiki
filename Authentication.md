@@ -1,4 +1,7 @@
-Mojang accounts are no longer supported by Minecraft. You must now use a Microsoft account.
+You can authenticate users with different methods in your Launcher. You can use `MicrosoftAuth` to authenticate users with Microsoft, `AzAuth` to authenticate users with Azuriom, and `CrackAuth` to authenticate users with a crack account.
+
+> [!WARNING]
+> Mojang accounts are no longer supported by Minecraft. You must now use a Microsoft account.
 
 # Microsoft authentication
 
@@ -141,9 +144,9 @@ let account = new CrackAuth().auth("GoldFrite");
 
 Authenticate a user with a crack account.
 
-| Parameter  | Type     | Description                | Required? |
-| ---------- | -------- | -------------------------- | --------- |
-| `username` | `string` | The username of the user.  | Yes       |
+| Parameter  | Type     | Description               | Required? |
+| ---------- | -------- | ------------------------- | --------- |
+| `username` | `string` | The username of the user. | Yes       |
 
 **Returns:** `Account` - The [account](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/account.d.ts) information.
 

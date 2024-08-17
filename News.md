@@ -1,4 +1,4 @@
-You can display news in your Launcher by using the `News` class.
+You can use News to get the news from your EML AdminTool website and display them in your Launcher.
 
 > [!WARNING]
 > Bootstraps requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
@@ -31,7 +31,7 @@ async function news() {
 
 Get all the news from the EML AdminTool.
 
-**Returns:** `Promise<News[]>` The [news](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/news.d.ts).
+**Returns:** `Promise<News[]>` - The [news](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/news.d.ts).
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.
 
@@ -39,7 +39,7 @@ Get all the news from the EML AdminTool.
 
 Get all the News categories from the EML AdminTool.
 
-**Returns:** `Promise<NewsCategory[]>` The [news categories](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/news.d.ts).
+**Returns:** `Promise<NewsCategory[]>` - The [news categories](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/news.d.ts).
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.
 
@@ -51,6 +51,6 @@ Get the News of a specific category.
 | ------------ | -------- | --------------------------------------------------------- | --------- |
 | `categoryId` | `number` | The ID of the category (got from `News.getCategories()`). | Yes       |
 
-**Returns:** `Promise<News[]>` The [news](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/news.d.ts) (empty array if the category does not exist).
+**Returns:** `Promise<News[]>` - The [news](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/news.d.ts) (empty array if the category does not exist).
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.

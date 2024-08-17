@@ -1,6 +1,4 @@
-You can use Maintenance to block users from using your Launcher.
-
-You can use the `Maintenance` class to block users from using your Launcher. It is recommended to use this class to check for maintenance and block the Launcher at the start of the application.
+You can use Maintenance to block users from using your Launcher. It is recommended to use this class to check for maintenance and block the Launcher at the start of the application.
 
 You need to block the Launcher by yourself if the maintenance is enabled.
 
@@ -37,6 +35,6 @@ async function maintenance() {
 
 Get the current Maintenance status from the EML AdminTool.
 
-**Returns:** `Promise<false>` - No maintenance • `Promise<Maintenance>` The [maintenance](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/maintenance.d.ts) information if maintenance is enabled.
+**Returns:** `Promise<null>` - No maintenance • `Promise<Maintenance>` - The [maintenance](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/maintenance.d.ts) information if maintenance is enabled.
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.

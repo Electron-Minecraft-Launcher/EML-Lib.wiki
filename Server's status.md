@@ -1,6 +1,4 @@
-You can check your server's status to display it in your Launcher.
-
-You can use the `ServerStatus` class to check your server's status.
+You can use Server's Status to check your server's status and display it in your Launcher.
 
 ```js
 const { ServerStatus } = require("eml-lib");
@@ -34,6 +32,6 @@ async function serverStatus() {
 
 Get the status of your Minecraft server.
 
-**Returns:** `Promise<ServerStatus>` The [server's status](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/status.d.ts) information.
+**Returns:** `Promise<ServerStatus>` - The [server's status](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/status.d.ts) information.
 
 **Throws:** `NET_ERROR` - If the request to the Minecraft server fails.
