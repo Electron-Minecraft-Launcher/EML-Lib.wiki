@@ -35,6 +35,8 @@ It allows you to check for updates, download and run the Bootstrap with a single
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails. • `EXEC_ERROR` - If the Bootstrap execution fails. • Different errors while downloading the Bootstrap.
 
+**Emits:** `download_progress` - The Bootstrap is downloading. • `download_error` - Error while downloading the Bootstrap. • `download_end` - The Bootstrap is downloaded.
+
 ## `Bootstraps.checkForUpdate()` method
 
 Check for updates of your Launcher. This method will return the version of the latest Bootstrap, but it will not download it.
@@ -58,6 +60,8 @@ Download the latest Bootstrap from the EML AdminTool. The downloaded Bootstrap w
 **Returns:** `Promise<string>` - The path to the downloaded Bootstrap.
 
 **Throws:** Different errors while downloading the Bootstrap.
+
+**Emits:** `download_progress` - The Bootstrap is downloading. • `download_error` - Error while downloading the Bootstrap. • `download_end` - The Bootstrap is downloaded.
 
 ## `Bootstraps.runUpdate()` method
 
