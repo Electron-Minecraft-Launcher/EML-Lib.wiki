@@ -27,14 +27,14 @@ async function auth() {
 }
 ```
 
-### `MicrosoftAuth` constructor
+## `MicrosoftAuth` constructor
 
 | Parameter  | Type                                         | Description                                                                                 | Required?                           |
 | ---------- | -------------------------------------------- | ------------------------------------------------------------------------------------------- | ----------------------------------- |
 | `window`   | `Electron.CrossProcessExports.BrowserWindow` | Your Electron application's main window (to create a child window for the Microsoft login). | Yes                                 |
 | `clientId` | `string`                                     | Your Microsoft application's client ID.                                                     | No (default is Minecraft client ID) |
 
-### `MicrosoftAuth.auth()` method
+## `MicrosoftAuth.auth()` method
 
 Authenticate a user with Microsoft. This method will open a child window to login.
 
@@ -44,7 +44,7 @@ Authenticate a user with Microsoft. This method will open a child window to logi
 
 - `AUTH_ERROR` - If the authentication fails.
 
-### `MicrosoftAuth.refresh()` method
+## `MicrosoftAuth.refresh()` method
 
 Refresh a user with Microsoft. This method will renew the user's token.
 
@@ -90,13 +90,13 @@ async function auth() {
 }
 ```
 
-### `AzAuth` constructor
+## `AzAuth` constructor
 
 | Parameter | Type     | Description                      | Required? |
 | --------- | -------- | -------------------------------- | --------- |
 | `url`     | `string` | The URL of your Azuriom website. | Yes       |
 
-### `AzAuth.auth()` method
+## `AzAuth.auth()` method
 
 Authenticate a user with Azuriom.
 
@@ -113,7 +113,7 @@ Authenticate a user with Azuriom.
 - `TWOFA_CODE_REQUIRED` - If the two-factor authentication code is required.
 - `AUTH_ERROR` - If the authentication fails.
 
-### `AzAuth.verify()` method
+## `AzAuth.verify()` method
 
 Verify a user with Azuriom.
 
@@ -127,7 +127,7 @@ Verify a user with Azuriom.
 
 - `AUTH_ERROR` - If the verification fails.
 
-### `AzAuth.logout()` method
+## `AzAuth.logout()` method
 
 Logout a user from Azuriom.
 
@@ -146,7 +146,7 @@ const { CrackAuth } = require("eml-lib");
 let account = new CrackAuth().auth("GoldFrite");
 ```
 
-### `CrackAuth.auth()` method
+## `CrackAuth.auth()` method
 
 Authenticate a user with a crack account.
 
