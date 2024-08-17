@@ -40,9 +40,7 @@ Authenticate a user with Microsoft. This method will open a child window to logi
 
 **Returns:** `Promise<Account>` - The [account](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/account.d.ts) information.
 
-**Throws:**
-
-- `AUTH_ERROR` - If the authentication fails.
+**Throws:** `AUTH_ERROR` - If the authentication fails.
 
 ## `MicrosoftAuth.refresh()` method
 
@@ -54,9 +52,7 @@ Refresh a user with Microsoft. This method will renew the user's token.
 
 **Returns:** `Promise<Account>` - The refreshed [account](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/account.d.ts) information.
 
-**Throws:**
-
-- `AUTH_ERROR` - If the refresh fails.
+**Throws:** `AUTH_ERROR` - If the refresh fails.
 
 # Azuriom authentication
 
@@ -80,7 +76,7 @@ async function auth() {
   } catch (error) {
     if (error.code === "TWOFA_CODE_REQUIRED") {
       try {
-        account = await auth.auth("GoldFrite", "MyPassword", "123456");
+        account = await auth.auth("GoldFrite", "MyPassword123", "123456");
       } catch (error) {
         console.error(error);
       }
@@ -108,10 +104,7 @@ Authenticate a user with Azuriom.
 
 **Returns:** `Promise<Account>` - The [account](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/account.d.ts) information.
 
-**Throws:**
-
-- `TWOFA_CODE_REQUIRED` - If the two-factor authentication code is required.
-- `AUTH_ERROR` - If the authentication fails.
+**Throws:** `TWOFA_CODE_REQUIRED` - If the two-factor authentication code is required. • `AUTH_ERROR` - If the authentication fails.
 
 ## `AzAuth.verify()` method
 
@@ -123,9 +116,7 @@ Verify a user with Azuriom.
 
 **Returns:** `Promise<Account>` - The [account](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/account.d.ts) information.
 
-**Throws:**
-
-- `AUTH_ERROR` - If the verification fails.
+**Throws:** `AUTH_ERROR` - If the verification fails.
 
 ## `AzAuth.logout()` method
 
@@ -156,6 +147,4 @@ Authenticate a user with a crack account.
 
 **Returns:** `Account` - The [account](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/account.d.ts) information.
 
-**Throws:**
-
-- `AUTH_ERROR` - If the username is invalid.
+**Throws:** `AUTH_ERROR` - If the username is invalid.

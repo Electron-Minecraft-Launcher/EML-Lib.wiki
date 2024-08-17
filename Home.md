@@ -1,1 +1,1 @@
-Welcome to the EML Lib wiki!
+Electron Minecraft Launcher Lib (EML Lib) is a Node.js library. It permits to authenticate, download Java and Minecraft and launch Minecraft.
