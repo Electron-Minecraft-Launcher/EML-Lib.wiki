@@ -33,7 +33,7 @@ Check for updates, download and run the Bootstrap if an update is available. Thi
 
 It allows you to check for updates, download and run the Bootstrap with a single function call, without having to call each function separately. However, this method will not return any value and give you no control over the process. If you need more control, you should use the other methods.
 
-**Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails. • `EXEC_ERROR` - If the Bootstrap execution fails. • Different errors while downloading the Bootstrap.
+**Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails. • `EXEC_ERROR` - If the Bootstrap execution fails. • `DOWNLOAD_ERROR` - If an error occurs while downloading the Bootstrap.
 
 **Emits:** `download_progress` - The Bootstrap is downloading. • `download_error` - Error while downloading the Bootstrap. • `download_end` - The Bootstrap is downloaded.
 
@@ -59,7 +59,7 @@ Download the latest Bootstrap from the EML AdminTool. The downloaded Bootstrap w
 
 **Returns:** `Promise<string>` - The path to the downloaded Bootstrap.
 
-**Throws:** Different errors while downloading the Bootstrap.
+**Throws:** `FETCH_ERROR` - If the request to download the Bootstrap fails. • `DOWNLOAD_ERROR` - If an error occurs while downloading the Bootstrap.
 
 **Emits:** `download_progress` - The Bootstrap is downloading. • `download_error` - Error while downloading the Bootstrap. • `download_end` - The Bootstrap is downloaded.
 

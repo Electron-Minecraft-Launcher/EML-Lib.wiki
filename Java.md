@@ -47,7 +47,7 @@ Get the files of the Java version to download.
 
 Download Java for the Minecraft version.
 
-**Throws:** Different errors while downloading Java.
+**Throws:** `FETCH_ERROR` - If the request to get the files fails. • `DOWNLOAD_ERROR` - If an error occurs while downloading Java.
 
 ## `Java.check()` method
 
