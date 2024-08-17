@@ -6,21 +6,19 @@ You need to block the Launcher by yourself if the maintenance is enabled.
 > Maintenance requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
 
 ```js
-const { Maintenance } = require("eml-lib");
+const { Maintenance } = require('eml-lib')
 
-maintenance();
+maintenance()
 
 async function maintenance() {
-  const maintenance = new Maintenance(
-    "https://admintool.electron-minecraft-launcher.com"
-  );
+  const maintenance = new Maintenance('https://admintool.electron-minecraft-launcher.com')
 
-  let isMaintenance;
+  let isMaintenance
 
   try {
-    isMaintenance = await maintenance.getMaintenance();
+    isMaintenance = await maintenance.getMaintenance()
   } catch (error) {
-    console.error(error);
+    console.error(error)
   }
 }
 ```

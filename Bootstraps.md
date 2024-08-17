@@ -4,19 +4,17 @@ You can use Bootstraps to update users' Launchers. It is recommended to use this
 > Bootstraps requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
 
 ```js
-const { Bootstraps } = require("eml-lib");
+const { Bootstraps } = require('eml-lib')
 
-bootstraps();
+bootstraps()
 
 async function bootstraps() {
-  const bootstraps = new Bootstraps(
-    "https://admintool.electron-minecraft-launcher.com"
-  );
+  const bootstraps = new Bootstraps('https://admintool.electron-minecraft-launcher.com')
 
   try {
-    await bootstraps.checkDownloadAndRun();
+    await bootstraps.checkDownloadAndRun()
   } catch (error) {
-    console.error(error);
+    console.error(error)
   }
 }
 ```

@@ -9,23 +9,23 @@ You can authenticate users with different methods in your Launcher. You can use 
 > Microsoft authentication **requires** Electron! Please install Electron with `npm i electron`.
 
 ```js
-const { MicrosoftAuth } = require("eml-lib");
-const { app, BrowserWindow } = require("electron");
+const { MicrosoftAuth } = require('eml-lib')
+const { app, BrowserWindow } = require('electron')
 
-app.whenReady().then(auth);
+app.whenReady().then(auth)
 
 async function auth() {
   // Create a simple window for demo.
-  const mainWindow = new BrowserWindow();
+  const mainWindow = new BrowserWindow()
 
-  const auth = new MicrosoftAuth(mainWindow);
+  const auth = new MicrosoftAuth(mainWindow)
 
-  let account;
+  let account
 
   try {
-    account = await auth.auth();
+    account = await auth.auth()
   } catch (error) {
-    console.error(error);
+    console.error(error)
   }
 }
 ```
@@ -65,26 +65,26 @@ If you have a website running [Azuriom](https://azuriom.com/), you can authentic
 > You must check the user's access token from your Minecraft server to ensure that the user is authenticated. See `verify` endpoint in the [Azuriom documentation](https://azuriom.com/docs/api-auth#v%C3%A9rification).
 
 ```js
-const { AzAuth } = require("eml-lib");
+const { AzAuth } = require('eml-lib')
 
-auth();
+auth()
 
 async function auth() {
-  const auth = new EMLLib.AzAuth("https://my-azuriom-website.com");
+  const auth = new EMLLib.AzAuth('https://my-azuriom-website.com')
 
-  let account;
+  let account
 
   try {
-    account = await auth.auth("GoldFrite", "MyPassword123");
+    account = await auth.auth('GoldFrite', 'MyPassword123')
   } catch (error) {
-    if (error.code === "TWOFA_CODE_REQUIRED") {
+    if (error.code === 'TWOFA_CODE_REQUIRED') {
       try {
-        account = await auth.auth("GoldFrite", "MyPassword123", "123456");
+        account = await auth.auth('GoldFrite', 'MyPassword123', '123456')
       } catch (error) {
-        console.error(error);
+        console.error(error)
       }
     }
-    console.error(error);
+    console.error(error)
   }
 }
 ```
@@ -135,9 +135,9 @@ Logout a user from Azuriom.
 > This authentication method is **not secure** and **not legal**. Please use crack authentication for tests and development purpose only.
 
 ```js
-const { CrackAuth } = require("eml-lib");
+const { CrackAuth } = require('eml-lib')
 
-let account = new CrackAuth().auth("GoldFrite");
+let account = new CrackAuth().auth('GoldFrite')
 ```
 
 ## `CrackAuth.auth()` method

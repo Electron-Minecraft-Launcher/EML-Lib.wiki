@@ -4,21 +4,19 @@ You can use Background to get the background from your EML AdminTool website and
 > Background requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
 
 ```js
-const { Background } = require("eml-lib");
+const { Background } = require('eml-lib')
 
-background();
+background()
 
 async function background() {
-  const background = new Background(
-    "https://admintool.electron-minecraft-launcher.com"
-  );
+  const background = new Background('https://admintool.electron-minecraft-launcher.com')
 
-  let currentBackground;
+  let currentBackground
 
   try {
-    currentBackground = await background.getBackground();
+    currentBackground = await background.getBackground()
   } catch (error) {
-    console.error(error);
+    console.error(error)
   }
 }
 ```

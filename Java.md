@@ -1,21 +1,17 @@
 You can use Java to manually download Java. However, you can also use [Launcher](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/wiki/Launcher) to automatically download Java.
 
 ```js
-const { Java } = require("eml-lib");
+const { Java } = require('eml-lib')
 
-java();
+java()
 
 async function java() {
-  const java = new Java(
-    null,
-    "goldfrite",
-    "https://admintool.electron-minecraft-launcher.com"
-  );
+  const java = new Java(null, 'goldfrite', 'https://admintool.electron-minecraft-launcher.com')
 
   try {
-    await java.download();
+    await java.download()
   } catch (error) {
-    console.error(error);
+    console.error(error)
   }
 }
 ```

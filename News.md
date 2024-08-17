@@ -4,19 +4,19 @@ You can use News to get the news from your EML AdminTool website and display the
 > Bootstraps requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
 
 ```js
-const { News } = require("eml-lib");
+const { News } = require('eml-lib')
 
-news();
+news()
 
 async function news() {
-  const news = new News("https://admintool.electron-minecraft-launcher.com");
+  const news = new News('https://admintool.electron-minecraft-launcher.com')
 
-  let newsList;
+  let newsList
 
   try {
-    newsList = await news.getNews();
+    newsList = await news.getNews()
   } catch (error) {
-    console.error(error);
+    console.error(error)
   }
 }
 ```
