@@ -1,7 +1,7 @@
 You can use Background to get the background from your EML AdminTool website and display it in your Launcher.
 
 > [!WARNING]
-> Bootstraps requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
+> Background requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
 
 ```js
 const { Background } = require("eml-lib");

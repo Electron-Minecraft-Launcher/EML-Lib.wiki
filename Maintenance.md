@@ -3,7 +3,7 @@ You can use Maintenance to block users from using your Launcher. It is recommend
 You need to block the Launcher by yourself if the maintenance is enabled.
 
 > [!WARNING]
-> Bootstraps requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
+> Maintenance requires an [EML AdminTool](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/) website to work.
 
 ```js
 const { Maintenance } = require("eml-lib");
