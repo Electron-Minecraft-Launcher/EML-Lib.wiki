@@ -12,10 +12,8 @@ async function java() {
     "https://admintool.electron-minecraft-launcher.com"
   );
 
-  let javaPath;
-
   try {
-    javaPath = await java.download();
+    await java.download();
   } catch (error) {
     console.error(error);
   }
