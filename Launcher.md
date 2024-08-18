@@ -15,10 +15,8 @@ async function launcher() {
     account: new EMLLib.CrackAuth().auth('GoldFrite')
   })
 
-  let minecraftPath
-
   try {
-    launcher.launch()
+    await launcher.launch()
   } catch (error) {
     console.error(error)
   }
