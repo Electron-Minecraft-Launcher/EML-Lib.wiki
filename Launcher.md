@@ -92,5 +92,5 @@ Launch Minecraft.
 | `clean_progress`          | [EVENT] The launcher is cleaning a file.                                     | The filename.                                                                                                                                                             |
 | `clean_end`               | [EVENT] The launcher has finished cleaning a type of files.                  | The amount of files cleaned.                                                                                                                                              |
 
-[STEP] - The event is a main step of the launch process.
+[STEP] - The event is a main step of the launch process.<br>
 [EVENT] - The event is an event of the step during the launch process.
