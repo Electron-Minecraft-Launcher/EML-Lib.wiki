@@ -45,6 +45,8 @@ Download Java for the Minecraft version.
 
 **Throws:** `FETCH_ERROR` - If the request to get the files fails. • `DOWNLOAD_ERROR` - If an error occurs while downloading Java.
 
+**Emits:** `download_progress` - Java is downloading. • `download_error` - Error while downloading Java. • `download_end` - Java is downloaded. • `java_info` - The Java version and architecture.
+
 ## `Java.check()` method
 
 Check if Java is correctly installed.
@@ -57,5 +59,3 @@ Check if Java is correctly installed.
 **Returns:** `{ version: string; arch: "64-bit" | "32-bit" }` - The Java version and architecture.
 
 **Throws:** `JAVA_ERROR` - If Java is not correctly installed.
-
-**Emits:** `download_progress` - Java is downloading. • `download_error` - Error while downloading Java. • `download_end` - Java is downloaded. • `java_info` - The Java version and architecture.
