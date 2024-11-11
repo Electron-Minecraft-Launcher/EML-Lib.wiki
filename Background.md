@@ -31,6 +31,6 @@ async function background() {
 
 Get the current Background from the EML AdminTool.
 
-**Returns:** `Promise<null>` - No background (you should include in your Launcher a default background) • `Promise<Background>` - The [background](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/background.d.ts) information a background is set.
+**Returns:** `Promise<null>` - No background (you should include in your Launcher a default background) • `Promise<Background>` - The [background](https://github.com/Electron-Minecraft-Launcher/EML-Lib-v2/blob/main/types/background.d.ts) information if a background is set.
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.
