@@ -27,7 +27,7 @@ async function background() {
 | --------- | -------- | -------------------------------------- | --------- |
 | `url`     | `string` | The URL of your EML AdminTool website. | Yes       |
 
-## `Maintenance.getBackground()` method
+## `Background.getBackground()` method
 
 Get the current Background from the EML AdminTool.
 
