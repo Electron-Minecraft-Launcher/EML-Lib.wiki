@@ -43,7 +43,7 @@ Get all the News categories from the EML AdminTool.
 
 **Throws:** `FETCH_ERROR` - If the request to the EML AdminTool website fails.
 
-## `News.getNewsByCategory()` method
+## ~~`News.getNewsByCategory()`~~ method
 
 > [!WARNING]
 > This method is currently deprecated, and returns an empty array. 
