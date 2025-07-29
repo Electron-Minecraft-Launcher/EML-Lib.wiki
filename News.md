@@ -45,6 +45,10 @@ Get all the News categories from the EML AdminTool.
 
 ## `News.getNewsByCategory()` method
 
+> [!WARNING]
+> This method is currently deprecated, and returns an empty array. 
+> The EML AdminTool API (`v2.0.0-beta.3`) does not support `News.getNewsByCategory()` anymore, but may be used in the future. Please use `News.getNews().filter(...)` instead.
+
 Get the News of a specific category.
 
 | Parameter    | Type     | Description                                               | Required? |
